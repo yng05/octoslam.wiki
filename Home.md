@@ -1,0 +1,21 @@
+Welcome to the Octoslam wiki!
+
+# What is Octoslam?
+
+Octoslam is a ROS package which converts ply files to bt files in other words, it creates octomap files out of point clouds.
+
+# How does it work generally?
+
+There are three main steps of Octoslam
+
+### Point Cloud Reader/Publisher
+Current prototype reads ply files under the resources folder and split it into small packages.Then it starts publishing topics which carry splitted point cloud. This module of octoslam serves to emulate any package which creates point cloud by fetching data from a camera or so and publishes it every time a new area of map is created.
+
+### Octree Creator
+This module of Octoslam, listens the packages which contains point cloud and accumulate every piece that acquired in a octree. Every time it gets the stop message from publisher, it publish another topic which contains accumulated octree -aka current map-.
+
+### Mapper
+Mapper simply listens the topics carrying octree files and prints bt file out of listened octrees to be projected in Octovis.
+
+You can find more detailed explanations of the main modules of octoslam in Functionalities page.
+
