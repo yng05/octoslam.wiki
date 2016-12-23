@@ -1,6 +1,6 @@
 This module of Octoslam, listens the packages which contains point cloud and accumulate every piece that acquired in a octree. Every time it gets the stop message from publisher, it publish another topic which contains accumulated octree -aka current map-.
 
-PCRP's steps of process is listed below:
+Octree Creator's steps of process is listed below:
 
 * Create a listener for PointCloud Topics
 * Create a listener for Done Message
