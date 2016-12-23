@@ -6,6 +6,8 @@ PCRP's steps of process is listed below:
 * Create a listener for Done Message
 * Create an OcTree as global variable
 * Every time a PointCloud package is recieved grow existed OcTree:
-* * Create a point3d which is consisted of x,y and z points of point data and add them to OcTree for each point on the received PointCloud package
+
+  1. Create a point3d which is consisted of x,y and z points of point data and add them to OcTree for each point on the received PointCloud package
+
 * Every time a Done Message is received publish the current OcTree
  
