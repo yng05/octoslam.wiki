@@ -17,5 +17,5 @@ This module of Octoslam, listens the packages which contains point cloud and acc
 ### Mapper
 Mapper simply listens the topics carrying octree files and prints bt file out of listened octrees to be projected in Octovis.
 
-You can find more detailed explanations of the main modules of octoslam in Functionalities page.
+You can find more detailed explanations of the main modules of octoslam in their own individual pages
 
