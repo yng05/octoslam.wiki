@@ -19,7 +19,7 @@ Mapper simply listens the topics carrying octree files and prints bt file out of
 
 You can find more detailed explanations of the main modules of octoslam in related pages by same name
 
-Why do we use OctoMap?
+# Why do we use OctoMap?
 OctoMap probabilistic mapping framework offers lucrative solution for robotic applications and navigating applications on the fields of probabilistic representation, modeling of unmapped areas and efficency with following features, sub-frameworks and approaches:
 
 * Octrees
