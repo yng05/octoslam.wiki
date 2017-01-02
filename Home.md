@@ -17,7 +17,7 @@ This module of Octoslam, listens the packages which contains point cloud and acc
 ### Mapper
 Mapper simply listens the topics carrying octree files and prints bt file out of listened octrees to be projected in Octovis.
 
-You can find more detailed explanations of the main modules of octoslam in related pages by same name
+You can find the implementation details of the octoslam's main modules in related pages by same name
 
 # Why do we use OctoMap?
 OctoMap Probabilistic Mapping Framework offers lucrative solutions and approaches for robotic applications and navigation on the fields of probabilistic representation, modeling of unmapped areas and efficency with following features, sub-frameworks and approaches:
