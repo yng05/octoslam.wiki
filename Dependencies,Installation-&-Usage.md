@@ -1,4 +1,4 @@
-Followed dependencies are used in Octoslam
+Following dependencies are used in Octoslam
 
 * octomap_ros
 * roscpp
