@@ -14,8 +14,8 @@ Flow:
 Input: Reads ply file by **pcl::io::loadPLYFile**
 
 Output: 
-* Type: **pcl::PointXYZ**, Name:pointcloud
-* Type: **string**, Name:donemessage
+* Type:Topic, Containing: **pcl::PointXYZ**, Name:pointcloud
+* Type:Topic, Containing: **string**, Name:donemessage
 
 **octree_creator**
 
@@ -30,11 +30,11 @@ Flow
 * Propagate current map when stop message received
 
 Input: 
-* Type: **pcl::PointXYZ**, Name:pointcloud
-* Type: **string**, Name:donemessage
+* Type:Topic, Containing: **pcl::PointXYZ**, Name:pointcloud
+* Type:Topic, Containing: **string**, Name:donemessage
 
 Output: 
-* Type: **octomap_msgs::Octomap**, Name:octree
+* Type:Topic, Containing: **octomap_msgs::Octomap**, Name:octree
 
 **mapper**
 
@@ -48,7 +48,7 @@ Flow:
 * Save as .bt file 
 
 Input:
-* Type: **octomap_msgs::Octomap**, Name:octree
+* Type:Topic, Containing: **octomap_msgs::Octomap**, Name:octree
 
 Output
-* Type: Binary terrain file, Name:result_tree.bt
+* Type: Binary terrain file, Containing: Final Map, Name:result_tree.bt
