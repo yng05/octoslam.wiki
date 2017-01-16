@@ -10,7 +10,7 @@ After the package **_octoslam_** copied under the **_src_** folder in catkin wor
 
 1. **Mapper** : rosrun octoslam mapper
 1. **Octree Creator** : rosrun octoslam octree_creator
-1. **Point Cloud Reader&Publiher** : rosrun octoslam pc_reader_publisher
+1. **Point Cloud Reader&Publisher** : rosrun octoslam pc_reader_publisher
 
 
 
