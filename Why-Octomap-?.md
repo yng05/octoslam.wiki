@@ -19,7 +19,7 @@ The map needs to be efficient with respect to access times but also with respect
 Octomap performs compression which is improved up to 44% by applying the combination of tree pruning and clamping update policy.
 
 ### 5. Maps with Rich Information
-It is possible to extend Octree nodes in course of storing additional data to enrich the map representation. Voxels could, for example, store terrain information, environmental data such as the temperature, or color information.
+It is possible to extend Octree nodes in order to store additional data to enrich the map representation. Voxels could, for example, store terrain information, environmental data such as the temperature, or color information.
 
 ### 6.Octree Hierarchies
 Octomap has an extension which allows to exploit hierarchical dependencies in the environment. This extension maintains a collection of submaps in a tree-structure, where each node represents a
