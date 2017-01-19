@@ -11,7 +11,7 @@ The approach used by Octomap offers means of combining the compactness of octree
 Another upside of the probabilistic sensor fusion is the fact that it allows for the integration of data from multiple sensors and of multiple robots.
 
 ### 3.Multi-Resolution Queries
-It is possible perform probabilistic updates only for the leaf nodes for Octomap map structure with integrated measurements. But inner nodes still can be used to enable multi-resolution queries since OctoMap works based on an hierarchical data structure.
+It is possible to perform probabilistic updates only for the leaf nodes for Octomap map structure with integrated measurements. But inner nodes still can be used to enable multi-resolution queries since OctoMap works based on an hierarchical data structure.
 
 ### 4.Octree Map Compression
 The map needs to be efficient with respect to access times but also with respect to memory consumption.Thus, having a compact model in memory is important in favor of mapping large environments, a robot keeping model in its main memory, and transmitting efficiently between multiple robots.
