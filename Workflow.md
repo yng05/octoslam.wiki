@@ -1,4 +1,4 @@
-### Emulator
+### PLY Reader/Converter
 
 **pc_reader_publisher**
 
@@ -55,7 +55,7 @@ Input:
 Output
 * Type: Binary terrain file, Containing: Final Map, Name:result_tree.bt
 
-### Converter
+### PC Listener/Converter
 
 **pc_listener_publisher**
 
