@@ -2,7 +2,7 @@ Welcome to the Octoslam wiki!
 
 # What is Octoslam?
 
-Octoslam is a ROS package which converts ply files to bt files in other words, it creates octomap files out of point clouds.
+Octoslam is a ROS package to convert point clouds to octomap.
 
 # How does it work generally?
 
