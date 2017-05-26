@@ -55,7 +55,7 @@ Input:
 Output
 * Type: Binary terrain file, Containing: Final Map, Name:result_tree.bt
 
-### Transmitter
+### Converter
 
 **pc_listener_publisher**
 
