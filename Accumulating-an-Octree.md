@@ -24,9 +24,9 @@ Limitless Octree Creator's steps of process is listed below:
 * Create an OcTree as global variable
 * Every time a PointCloud package is recieved 
 
-Grow existed OcTree: Create a point3d which is consisted of x,y and z points of point data and add them to OcTree for each point on the received PointCloud package
+* * Grow existed OcTree: Create a point3d which is consisted of x,y and z points of point data and add them to OcTree for each point on the received PointCloud package
 
-Send the piece for real time visualization: Create a point3d which is consisted of x,y and z points of point data and save them into OcTree for each point on the received PointCloud package and publish octree fragment.
+* * Send the piece for real time visualization: Create a point3d which is consisted of x,y and z points of point data and save them into OcTree for each point on the received PointCloud package and publish octree fragment.
 
 * Every time a Done Message is received publish the resulting OcTree
  
