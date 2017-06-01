@@ -6,7 +6,7 @@ Octoslam is a ROS package to convert point clouds to octomap.
 
 # How does it work generally?
 
-![](http://imgur.com/a/P0Qe8)
+![](http://imgur.com/e8QGfyZ)
 
 ### Point Cloud Reader/Publisher
 Reads ply files under the resources folder and split it into small packages.Then it starts publishing topics which carry splitted point cloud. This module of octoslam serves to emulate any package which creates point cloud by fetching data from a camera or so and publishes it every time a new area of map is created.
